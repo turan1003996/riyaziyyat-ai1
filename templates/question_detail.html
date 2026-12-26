@@ -21,12 +21,6 @@
             <p class="text-dark fs-5 mb-4" style="line-height: 1.7; white-space: pre-line;">{{ question.content }}</p>
             {% endif %}
 
-            {% if question.image_file %}
-            <div class="mb-4 text-center">
-                <img src="{{ url_for('static', filename='uploads/' + question.image_file) }}" class="img-fluid rounded-4 shadow-sm max-vh-50" alt="Sual Şəkli">
-            </div>
-            {% endif %}
-
             <div class="d-flex align-items-center gap-3 pt-3 border-top">
                 <div class="rounded-circle bg-primary bg-opacity-10 text-primary fw-bold d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
                     {{ question.author.username[0].upper() }}

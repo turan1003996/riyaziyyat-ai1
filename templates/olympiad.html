@@ -13,7 +13,7 @@
             </div>
 
             {% if current_user.is_authenticated %}
-                <form action="{{ url_for('olympiad') }}" method="POST" enctype="multipart/form-data">
+                <form action="{{ url_for('olympiad') }}" method="POST">
                     <div class="mb-3">
                         <label class="form-label fw-semibold small text-muted">Mövzu Başlığı</label>
                         <input type="text" name="title" class="form-control rounded-3 border-light bg-light" required placeholder="Məs: Cəbr - Bərabərsizliklər">
@@ -41,11 +41,6 @@
                     <div class="mb-3">
                         <label class="form-label fw-semibold small text-muted">Mətn (LaTeX dəstəklənir: $x^2$)</label>
                         <textarea name="content" class="form-control rounded-3 border-light bg-light" rows="4" required placeholder="Sualınızı və ya fikrinizi təfərrüatlı yazın..."></textarea>
-                    </div>
-
-                    <div class="mb-4">
-                        <label class="form-label fw-semibold small text-muted">Şəkil Qoş (Opsional)</label>
-                        <input type="file" name="image" class="form-control rounded-3 border-light bg-light">
                     </div>
 
                     <button type="submit" class="btn btn-primary w-100 py-2.5 rounded-3 fw-bold shadow-sm">

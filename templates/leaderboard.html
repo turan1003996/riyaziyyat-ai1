@@ -16,7 +16,6 @@
                             <tr>
                                 <th># Sıra</th>
                                 <th>İstifadəçi Adı</th>
-                                <th>Status</th>
                                 <th>Xallar</th>
                             </tr>
                         </thead>
@@ -25,18 +24,11 @@
                             <tr>
                                 <td class="fw-bold">{{ loop.index }}</td>
                                 <td class="fw-bold text-info">{{ user.username }}</td>
-                                <td>
-                                    {% if user.is_pro %}
-                                        <span class="badge bg-success">PRO</span>
-                                    {% else %}
-                                        <span class="badge bg-secondary">Standart</span>
-                                    {% endif %}
-                                </td>
                                 <td><span class="badge bg-primary fs-6">{{ user.points }} Xal</span></td>
                             </tr>
                             {% else %}
                             <tr>
-                                <td colspan="4" class="text-center text-secondary py-3">Heç bir istifadəçi tapılmadı.</td>
+                                <td colspan="3" class="text-center text-secondary py-3">Heç bir istifadəçi tapılmadı.</td>
                             </tr>
                             {% endfor %}
                         </tbody>
